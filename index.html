@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rule-Based Query Tagger</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Rule-Based Query Tagger</h1>
+    <p class="subtitle">Type a query and it will be tagged using keyword matching.</p>
+
+    <section class="card">
+      <form id="query-form">
+        <label for="query-input">Your query</label>
+        <textarea id="query-input" rows="4" maxlength="500"
+          placeholder="e.g. Is there a summer internship for web developers?"></textarea>
+        <p id="error" class="error" role="alert"></p>
+        <div class="buttons">
+          <button type="submit">Classify</button>
+          <button type="button" id="clear-btn" class="secondary">Clear</button>
+        </div>
+      </form>
+
+      <div class="examples">
+        <span>Try:</span>
+        <button type="button" class="example">My website shows a server error</button>
+        <button type="button" class="example">How can I apply for an internship?</button>
+        <button type="button" class="example">When is the next hackathon?</button>
+        <button type="button" class="example">We would like to sponsor your college</button>
+        <button type="button" class="example">What are your office timings?</button>
+      </div>
+    </section>
+
+    <section id="result" class="card" hidden aria-live="polite">
+      <h2>Result</h2>
+      <p>Category: <span id="category" class="tag"></span></p>
+      <p id="matches"></p>
+      <ul id="scores" class="scores"></ul>
+    </section>
+
+    <section class="card">
+      <h2>History</h2>
+      <table>
+        <thead>
+          <tr><th>Query</th><th>Category</th></tr>
+        </thead>
+        <tbody id="history"></tbody>
+      </table>
+      <p id="empty-history" class="muted">No queries classified yet.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

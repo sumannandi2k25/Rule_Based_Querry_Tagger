@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f1f4f9;
+  color: #1f2937;
+  line-height: 1.5;
+  padding: 32px 16px;
+}
+
+.container { max-width: 680px; margin: 0 auto; }
+
+h1 { text-align: center; font-size: 1.9rem; }
+h2 { font-size: 1.2rem; margin-bottom: 10px; }
+
+.subtitle { text-align: center; color: #6b7280; margin-bottom: 24px; }
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+}
+
+label { display: block; font-weight: 600; margin-bottom: 6px; }
+
+textarea {
+  width: 100%;
+  padding: 12px;
+  font: inherit;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  resize: vertical;
+}
+
+textarea:focus { outline: 2px solid #2563eb; border-color: transparent; }
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 22px;
+  background: #2563eb;
+  color: #fff;
+}
+
+button:hover { filter: brightness(0.92); }
+button.secondary { background: #e5e7eb; color: #1f2937; }
+
+.buttons { display: flex; gap: 10px; margin-top: 8px; }
+
+.error { color: #dc2626; font-size: 0.9rem; min-height: 1.4em; }
+
+.examples { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; align-items: center; }
+
+.examples .example {
+  background: #eef2ff;
+  color: #3730a3;
+  font-size: 0.85rem;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 3px 14px;
+  border-radius: 20px;
+  color: #fff;
+  font-weight: 600;
+}
+
+.tag.tech        { background: #2563eb; }
+.tag.internship  { background: #15803d; }
+.tag.event       { background: #c2410c; }
+.tag.partnership { background: #7e22ce; }
+.tag.general     { background: #4b5563; }
+
+.scores { list-style: none; margin-top: 10px; }
+
+.scores li {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 5px 0;
+}
+
+table { width: 100%; border-collapse: collapse; }
+
+th, td {
+  text-align: left;
+  padding: 8px;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.muted { color: #6b7280; font-size: 0.9rem; margin-top: 8px; }
