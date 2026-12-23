@@ -106,11 +106,11 @@ The application will automatically classify each query based on its matching key
 
 ## 👨‍💻 Author
 
-**YOUR NAME**
+**SUMAN NANDI**
 
 Computer Science and Engineering Student
 
-GitHub: [YOUR-GITHUB-PROFILE](https://github.com/YOUR-USERNAME)
+GitHub: [https://github.com/sumannandi2k25](https://github.com/sumannandi2k25)
 
 ---
 
