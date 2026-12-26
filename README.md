@@ -108,7 +108,7 @@ The application will automatically classify each query based on its matching key
 
 **SUMAN NANDI**
 
-GitHub: [https://github.com/sumannandi2k25](https://github.com/sumannandi2k25/Rule_Based_Querry_Tagger)
+GitHub: [https://github.com/sumannandi2k25/Rule_Based_Querry_Tagger](https://github.com/sumannandi2k25/Rule_Based_Querry_Tagger)
 
 ---
 
